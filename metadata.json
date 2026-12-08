@@ -1,0 +1,6 @@
+{
+  "name": "Wright Brothers Roofing",
+  "description": "Wright Brothers Roofing provides residential and commercial roofing, roof repairs, roof inspections, gutters, and siding across Lago Vista, Austin, and Marble Falls, TX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
